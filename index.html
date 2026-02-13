@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>图片字幕生成器</title>
+    <title>图片字幕生成器 | Photo Subtitle Generator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,7 +21,7 @@
                     <div class="upload-area" id="uploadArea">
                         <input type="file" id="imageInput" accept="image/jpeg,image/png,image/jpg" hidden>
                         <button class="btn btn-primary upload-btn" id="uploadBtn">
-                            <span>+ 选择图片</span>
+                            <span>选择图片</span>
                         </button>
                         <div class="file-name" id="fileName"></div>
                     </div>
@@ -33,17 +33,17 @@
                     <div class="settings-grid">
                         <div class="setting-item">
                             <label for="captionHeight">字幕高度</label>
-                            <div class="input-with-unit">
-                                <input type="number" id="captionHeight" value="80" min="20" max="300">
-                                <span class="unit">px</span>
+                            <div class="slider-wrapper">
+                                <input type="range" id="captionHeight" value="80" min="20" max="500" step="10">
+                                <span class="slider-value" id="captionHeightValue">80px</span>
                             </div>
                         </div>
 
                         <div class="setting-item">
                             <label for="fontSize">字体大小</label>
-                            <div class="input-with-unit">
-                                <input type="number" id="fontSize" value="40" min="12" max="100">
-                                <span class="unit">px</span>
+                            <div class="slider-wrapper">
+                                <input type="range" id="fontSize" value="40" min="12" max="300" step="5">
+                                <span class="slider-value" id="fontSizeValue">40px</span>
                             </div>
                         </div>
 
@@ -94,13 +94,17 @@
 
                 <!-- Action Buttons -->
                 <div class="action-buttons">
-                    <button class="btn btn-primary btn-large" id="generateBtn">生成字幕图片</button>
-                    <button class="btn btn-secondary btn-large" id="saveBtn" disabled>保存图片</button>
+                    <button class="btn btn-primary btn-large" id="generateBtn">
+                        <span>生成字幕图片</span>
+                    </button>
+                    <button class="btn btn-secondary btn-large" id="saveBtn" disabled>
+                        <span>保存图片</span>
+                    </button>
                 </div>
 
                 <!-- Success Message -->
                 <div class="success-message" id="successMessage">
-                    字幕图片生成成功！
+                    <span>字幕图片生成成功！</span>
                 </div>
             </div>
 
@@ -110,7 +114,7 @@
                 <div class="preview-area" id="previewArea">
                     <canvas id="previewCanvas"></canvas>
                     <div class="placeholder" id="placeholder">
-                        <div class="placeholder-icon">📷</div>
+                        <div class="placeholder-icon"></div>
                         <div class="placeholder-text">请先上传图片</div>
                     </div>
                 </div>
