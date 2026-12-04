@@ -1,10 +1,19 @@
 # 图片字幕生成器 photo_sub_gen
 
-无需后端和构建工具的静态网页。选择本地图片、输入多行字幕，在浏览器 Canvas 中合成并下载 PNG。
+**选择本地图片、输入多行字幕，在浏览器 Canvas 中合成并下载 PNG。** 无需后端和构建工具的静态网页。
 
-## 启动与使用
+[![License](https://img.shields.io/badge/license-未提供-lightgrey)](#license)
+[![Online](https://img.shields.io/badge/在线使用-Vercel-3B6D11)](https://photo-sub-gen.vercel.app)
 
-把本仓库完整下载后，直接用现代浏览器打开 [index.html](index.html)。不需要 npm、Python、API Key 或联网依赖。也可部署整个目录到静态网站托管，入口仍为 `index.html`。
+**在线使用**：[photo-sub-gen.vercel.app](https://photo-sub-gen.vercel.app) · [使用步骤](#使用步骤) · [目录与实现](#目录与实现)
+
+<p align="center">
+  <img src="image.png" width="720" alt="图片字幕生成器界面截图">
+</p>
+
+## 使用步骤
+
+打开 [index.html](index.html) 或 [在线版](https://photo-sub-gen.vercel.app)。不需要 npm、Python、API Key 或联网依赖。也可部署整个目录到静态网站托管，入口仍为 `index.html`。
 
 1. 点击「选择图片」或拖入图片。文件选择器接受 JPG/JPEG/PNG；脚本检查图片 MIME，拒绝超过 10 MB 的文件。
 2. 输入字幕，每次换行代表一条字幕，空行会被忽略。长句不会按画布宽度自动折行，应手动分行。
@@ -33,5 +42,7 @@
 ## 数据与授权
 
 当前代码只在浏览器内读取本地文件，没有图片上传、统计或外部脚本请求；下载由用户点击触发。部署平台自身的访问日志另计。发布结果前请核对原图、文字和字体的使用权限。
+
+## License
 
 仓库目前没有 LICENSE 文件，尚未提供完整的再分发或商用授权；不能仅因代码可见就推定为开源许可。
