@@ -11,6 +11,8 @@
   <img src="image.png" width="720" alt="图片字幕生成器界面截图">
 </p>
 
+[English](README_en.md) · 中文
+
 ## 使用步骤
 
 打开 [index.html](index.html) 或 [在线版](https://photo-sub-gen.vercel.app)。不需要 npm、Python、API Key 或联网依赖。也可部署整个目录到静态网站托管，入口仍为 `index.html`。
